@@ -1,23 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import covjek from "./Person";
+import { sum } from "./Utility";
+import { num1 as PRVI } from "./Utility";
+import * as sve from "./Utility";
+import { car } from "./Car";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <p>{covjek.firstname}</p>
+      <p>{sum(1, 2)}</p>
+      <p>{PRVI}</p>
+      <p>{sve.num2}</p>
+      <p>{car.name}</p>
     </div>
   );
 }
